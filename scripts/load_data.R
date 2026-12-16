@@ -17,6 +17,7 @@ if (file.exists(snapshot_path) &&
   quit(save = "no", status = 0)
 }
 
+
 source("scripts/load_packages.R")
 
 countries <- countrycode::codelist |>
